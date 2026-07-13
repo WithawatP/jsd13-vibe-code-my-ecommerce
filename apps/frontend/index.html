@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLEXIWARDROBE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: "#F0E9E3",
+            taupe: "#D0C8BD",
+            softgray: "#D9D9D9",
+            warmgrey: "#AD9D8D",
+            burgundy: "#72393F",
+            charcoal: "#332E2B",
+          },
+          fontFamily: {
+            heading: ['"Syncopate"', "sans-serif"],
+            serif: ['"Playfair Display"', "serif"],
+            body: ['"Inter"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-softgray text-charcoal font-body">
+
+  <header class="border-b border-warmgrey bg-cream">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <span class="font-heading text-sm tracking-widest uppercase">FlexiWardrobe</span>
+      <nav class="hidden md:flex gap-8 text-xs tracking-widest uppercase">
+        <a href="#products" class="hover:text-burgundy transition-colors">Shop</a>
+        <a href="#capsules" class="hover:text-burgundy transition-colors">Capsules</a>
+        <a href="#" class="hover:text-burgundy transition-colors">About</a>
+      </nav>
+      <button id="menu-toggle" class="md:hidden text-charcoal">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden md:hidden border-t border-warmgrey px-6 py-4 flex flex-col gap-4 text-xs tracking-widest uppercase">
+      <a href="#products" class="hover:text-burgundy">Shop</a>
+      <a href="#capsules" class="hover:text-burgundy">Capsules</a>
+      <a href="#" class="hover:text-burgundy">About</a>
+    </nav>
+  </header>
+
+  <section class="border-b border-warmgrey">
+    <div class="max-w-7xl mx-auto px-6 py-16 md:py-24">
+      <div class="flex items-end justify-between mb-8">
+        <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl uppercase font-bold leading-none">Collection</h1>
+        <span class="hidden md:block font-body text-xs tracking-widest text-warmgrey">DROP 01 / 2026</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 border border-warmgrey">
+        <div class="md:col-span-2 border-b md:border-b-0 md:border-r border-warmgrey aspect-[4/3] bg-cream flex items-center justify-center overflow-hidden">
+          <img id="hero-image" src="" alt="Featured" class="w-full h-full object-cover" />
+        </div>
+        <div class="grid grid-rows-2">
+          <div class="border-b border-warmgrey aspect-square bg-cream flex items-center justify-center overflow-hidden">
+            <img id="hero-detail-1" src="" alt="Detail 1" class="w-full h-full object-cover" />
+          </div>
+          <div class="aspect-square bg-cream flex items-center justify-center overflow-hidden">
+            <img id="hero-detail-2" src="" alt="Detail 2" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-between items-center mt-4 text-xs text-warmgrey tracking-widest uppercase">
+        <span>FLEXIWARDROBE&trade;</span>
+        <span>|||||||||||||</span>
+        <span>LIMITED EDITION</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="capsules" class="border-b border-warmgrey bg-cream">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="font-heading text-3xl md:text-5xl uppercase font-bold text-center mb-12">Capsules</h2>
+      <div id="capsules-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <section id="products" class="border-b border-warmgrey">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="font-heading text-3xl md:text-5xl uppercase font-bold text-center mb-4">New Arrivals</h2>
+      <p class="font-serif text-center text-warmgrey mb-12 italic">Curated pieces for the modern wardrobe</p>
+      <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <section class="border-b border-warmgrey bg-cream">
+    <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="border border-warmgrey p-8 md:p-12">
+        <h3 class="font-heading text-xl uppercase font-bold mb-4">Capsule Detail</h3>
+        <p class="text-sm text-warmgrey mb-6">Select a capsule to view its curated products.</p>
+        <div id="capsule-detail" class="space-y-4"></div>
+      </div>
+      <div class="border border-warmgrey p-8 md:p-12">
+        <h3 class="font-heading text-xl uppercase font-bold mb-4">Product Spotlight</h3>
+        <p class="text-sm text-warmgrey mb-6">Click any product to see variants and stock.</p>
+        <div id="product-detail" class="space-y-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-warmgrey bg-cream">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="font-heading text-sm uppercase font-bold mb-4">FlexiWardrobe</h4>
+        <p class="text-xs text-warmgrey leading-relaxed">Luxury streetwear for the contemporary individual. Crafted with intention.</p>
+      </div>
+      <div>
+        <h4 class="font-heading text-sm uppercase font-bold mb-4">Navigate</h4>
+        <div class="flex flex-col gap-2 text-xs text-warmgrey">
+          <a href="#products" class="hover:text-burgundy">Shop</a>
+          <a href="#capsules" class="hover:text-burgundy">Capsules</a>
+          <a href="#" class="hover:text-burgundy">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-heading text-sm uppercase font-bold mb-4">Connect</h4>
+        <p class="text-xs text-warmgrey">hello@flexiwardrobe.com</p>
+      </div>
+    </div>
+    <div class="border-t border-warmgrey px-6 py-4 text-center text-xs text-warmgrey tracking-widest uppercase">
+      &copy; 2026 FlexiWardrobe. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

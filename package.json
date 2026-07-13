@@ -1,0 +1,12 @@
+{
+  "name": "flexiwardrobe-mono",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --names backend,frontend --prefix-colors blue,green \"npm run dev --prefix apps/backend\" \"npm run dev --prefix apps/frontend\"",
+    "install:all": "npm install --prefix apps/backend && npm install --prefix apps/frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
